@@ -1,0 +1,10 @@
+# MATLAB
+*.asv
+*.m~
+# Results: only the latest run (resultats/ultim) is versioned, without the heavy .mat files
+resultats/*
+!resultats/ultim/
+resultats/ultim/*.mat
+# Python
+__pycache__/
+*.pyc
